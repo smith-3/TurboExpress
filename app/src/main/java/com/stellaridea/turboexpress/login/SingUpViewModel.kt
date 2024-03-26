@@ -15,6 +15,7 @@ import kotlinx.coroutines.tasks.await
 class SingUpViewModel : ViewModel() {
     private val auth: FirebaseAuth = Firebase.auth
     private val db = FirebaseFirestore.getInstance()
+
     val imageUrl = MutableLiveData<String>()
 
     fun updateImageUrl(url: String) {

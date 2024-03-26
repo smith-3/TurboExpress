@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Email
@@ -27,17 +28,17 @@ import com.stellaridea.turboexpress.R
 fun TransparentButton(
     modifier: Modifier,
     text: String,
-    isImageVector: Boolean,
+    isImageVector: Boolean = true,
     imageVector: ImageVector = Icons.Default.Email,
     imagePainter: Painter = painterResource(id = R.drawable.icon),
     color: Color,
     colorText: Color,
     clicked:Boolean = false,
     activate: Boolean = true,
-    action:(() -> Unit)? =null //Accion a realizar cuando se rpecione el boton
+    action:(() -> Unit)? =null
 ) {
 
-    Box(modifier = modifier.fillMaxWidth()) {
+    Box(modifier = modifier.fillMaxWidth().padding(10.dp)) {
         Button(
             onClick = {
                 if (action != null) {

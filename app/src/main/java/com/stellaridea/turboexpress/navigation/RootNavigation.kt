@@ -8,6 +8,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.navigation
 import com.google.firebase.auth.FirebaseAuth
 import com.stellaridea.turboexpress.login.SingUpScreen
+import com.stellaridea.turboexpress.maps.MapsScreen
 import com.stellaridea.turboexpress.ui.common.Exit
 
 @Composable
@@ -18,7 +19,7 @@ fun RootNavigationGraph(navController: NavHostController) {
     NavHost(
         navController = navController,
         route = GraphRoot.ROOT,
-        startDestination = GraphRoot.HOME
+        startDestination = GraphRoot.LOGIN
     ) {
         homeNav(navController)
         composable(route = GraphRoot.LOGIN) {
@@ -33,10 +34,10 @@ fun NavGraphBuilder.homeNav(navController: NavHostController) {
         route = GraphRoot.HOME
     ) {
         composable(route = Graph.PROFILE) {
-            SingUpScreen(navController)
+            MapsScreen()
         }
         composable(route = Graph.HOME) {
-            SingUpScreen(navController)
+            MapsScreen()
         }
         composable(route = Graph.PDF_TYPE_SELECTION) {
             SingUpScreen(navController)
