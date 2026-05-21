@@ -1,4 +1,4 @@
-package com.stellaridea.turboexpress.maps
+package com.stellaridea.turboexpress.ui.screen.maps
 
 import android.annotation.SuppressLint
 import android.content.Context

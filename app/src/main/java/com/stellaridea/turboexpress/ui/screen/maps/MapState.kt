@@ -1,4 +1,4 @@
-package com.stellaridea.turboexpress.maps
+package com.stellaridea.turboexpress.ui.screen.maps
 
 import com.google.android.gms.maps.model.MapStyleOptions
 import com.google.maps.android.compose.MapProperties

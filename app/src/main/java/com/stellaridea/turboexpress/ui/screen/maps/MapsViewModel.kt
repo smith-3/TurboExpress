@@ -1,4 +1,4 @@
-package com.stellaridea.turboexpress.maps
+package com.stellaridea.turboexpress.ui.screen.maps
 
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf

@@ -7,8 +7,8 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.navigation
 import com.google.firebase.auth.FirebaseAuth
-import com.stellaridea.turboexpress.login.SingUpScreen
-import com.stellaridea.turboexpress.maps.MapsScreen
+import com.stellaridea.turboexpress.ui.screen.login.SingUpScreen
+import com.stellaridea.turboexpress.ui.screen.maps.MapsScreen
 import com.stellaridea.turboexpress.ui.common.Exit
 
 @Composable
